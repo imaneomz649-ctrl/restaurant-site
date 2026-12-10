@@ -27,3 +27,8 @@ This project is a restaurant website created using HTML and CSS. It presents a r
 **Imane Oumouzoune**
 
 Digital Development Student | Aspiring Full-Stack Developer
+
+## Aperçu du projet
+
+![Restaurant Homepage](<Capture d’écran 2026-12-10 162818.png>)
+
